@@ -5,39 +5,85 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Submission Screenshots</title>
 
-    <style>
-        body{
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-   font-family: 'Poppins', sans-serif;
-          text-align: center;
-            padding: 20px;
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            padding: 30px;
             background: #f4f4f4;
+            color: #333;
         }
 
-        h1{
+        h1 {
             margin-bottom: 30px;
         }
 
-        img{
+        section {
+            margin-bottom: 50px;
+        }
+
+        img {
             width: 80%;
             max-width: 900px;
-            margin: 20px 0;
+            margin: 15px 0;
             border: 2px solid #ccc;
+            border-radius: 10px;
+        }
+
+        a {
+            color: #2b6cb0;
+        }
+
+        pre {
+            text-align: left;
+            background: #fff;
+            padding: 15px;
+            display: inline-block;
+            border: 1px solid #ddd;
         }
     </style>
 </head>
+
 <body>
 
-    <h1>Assignment Screenshots</h1>
+    <h1>Assignment Submission</h1>
 
-    <h2>Lighthouse Report</h2>
-    <img src="screenshots.png/lighthouse.png" alt="Lighthouse Screenshot">
+    <section>
+        <h2>Font Used</h2>
+        <p>
+            Font is from Google Fonts:
+            <a href="https://fonts.google.com/specimen/Poppins" target="_blank">
+            
+            </a>
+        </p>
 
-    <h2>Validator Report</h2>
-    <img src="screenshots.png/validator.png" alt="Validator Screenshot">
+        <pre>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
 
-    <h2>WAVE Report</h2>
-    <img src="screenshots.png/wave.png" alt="WAVE Screenshot">
+body {
+    font-family: 'Poppins', sans-serif;
+}
+        </pre>
+    </section>
+
+    <section>
+        <h2>Lighthouse Report</h2>
+        <img src="screenshots.png/lighthouse.png" alt="Lighthouse Screenshot">
+    </section>
+
+
+    <section>
+        <h2>Validation Report</h2>
+        <img src="screenshots.png/validator.png" alt="Validator Screenshot">
+    </section>
+
+   
+    <section>
+        <h2>Contrast (WAVE Report)</h2>
+        <img src="screenshots.png/wave.png" alt="WAVE Screenshot">
+    </section>
 
 </body>
 </html>
