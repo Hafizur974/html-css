@@ -56,4 +56,4 @@ No installation or build step is needed.
 
 ## Author
 
-**Hafizur** ([@Hafizur974](https://github.com/Hafizur974))
+([@Hafizur974](https://github.com/Hafizur974))
